@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T17:25:50Z",
+  "generated_at": "2026-12-20T17:33:45Z",
   "exchange": "kraken",
   "cache_hit": false,
   "portfolio": {
-    "total_usd": 4.61,
+    "total_usd": 4.58,
     "stablecoins_usd": 0.25,
     "balances": [
       {
@@ -11,11 +11,11 @@
         "symbol": "SOL",
         "coingecko_id": "solana",
         "qty": 0.0294122794,
-        "price_usd": 59.88,
-        "usd_value": 1.76,
-        "change_24h_pct": 5.43,
+        "price_usd": 60.31,
+        "usd_value": 1.77,
+        "change_24h_pct": 1.81,
         "avg_buy": 151.0,
-        "pnl_pct": -60.3,
+        "pnl_pct": -60.1,
         "is_stablecoin": false
       },
       {
@@ -23,9 +23,9 @@
         "symbol": "PENGU",
         "coingecko_id": "pudgy-penguins",
         "qty": 360.4388,
-        "price_usd": 0.0034044,
-        "usd_value": 1.23,
-        "change_24h_pct": 3.27,
+        "price_usd": 0.00333453,
+        "usd_value": 1.2,
+        "change_24h_pct": -0.89,
         "avg_buy": null,
         "pnl_pct": null,
         "is_stablecoin": false
@@ -35,11 +35,11 @@
         "symbol": "ETH",
         "coingecko_id": "ethereum",
         "qty": 0.0004263603,
-        "price_usd": 1553.89,
+        "price_usd": 1550.04,
         "usd_value": 0.66,
-        "change_24h_pct": 4.45,
+        "change_24h_pct": 0.96,
         "avg_buy": 3151.0,
-        "pnl_pct": -50.7,
+        "pnl_pct": -50.8,
         "is_stablecoin": false
       },
       {
@@ -47,11 +47,11 @@
         "symbol": "BTC",
         "coingecko_id": "bitcoin",
         "qty": 1.073e-05,
-        "price_usd": 46980,
+        "price_usd": 46808,
         "usd_value": 0.5,
-        "change_24h_pct": 3.59,
+        "change_24h_pct": 0.33,
         "avg_buy": 90111.0,
-        "pnl_pct": -47.9,
+        "pnl_pct": -48.1,
         "is_stablecoin": false
       },
       {
@@ -59,9 +59,9 @@
         "symbol": "USDT",
         "coingecko_id": "tether",
         "qty": 0.25153466,
-        "price_usd": 0.999432,
+        "price_usd": 0.999541,
         "usd_value": 0.25,
-        "change_24h_pct": 0.03,
+        "change_24h_pct": 0.0,
         "avg_buy": null,
         "pnl_pct": null,
         "is_stablecoin": true
@@ -71,11 +71,11 @@
         "symbol": "OPN",
         "coingecko_id": "opinion",
         "qty": 8.428,
-        "price_usd": 0.02420573,
-        "usd_value": 0.2,
-        "change_24h_pct": 1.1,
+        "price_usd": 0.02276962,
+        "usd_value": 0.19,
+        "change_24h_pct": -4.97,
         "avg_buy": 0.3326,
-        "pnl_pct": -92.7,
+        "pnl_pct": -93.2,
         "is_stablecoin": false
       },
       {
@@ -83,11 +83,11 @@
         "symbol": "BABY",
         "coingecko_id": "babylon",
         "qty": 0.02231,
-        "price_usd": 0.00474956,
+        "price_usd": 0.00458391,
         "usd_value": 0.0,
-        "change_24h_pct": -0.41,
+        "change_24h_pct": -3.01,
         "avg_buy": 0.028,
-        "pnl_pct": -83.0,
+        "pnl_pct": -83.6,
         "is_stablecoin": false
       },
       {
@@ -107,11 +107,11 @@
         "symbol": "EIGEN",
         "coingecko_id": "eigenlayer",
         "qty": 0.007378,
-        "price_usd": 0.079652,
+        "price_usd": 0.082104,
         "usd_value": 0.0,
-        "change_24h_pct": 2.23,
+        "change_24h_pct": 3.1,
         "avg_buy": 0.3,
-        "pnl_pct": -73.4,
+        "pnl_pct": -72.6,
         "is_stablecoin": false
       },
       {
@@ -251,9 +251,9 @@
         "symbol": "ZUSD",
         "coingecko_id": "usd-coin",
         "qty": 0.0014,
-        "price_usd": 0.999737,
+        "price_usd": 0.99978,
         "usd_value": 0.0,
-        "change_24h_pct": 0.02,
+        "change_24h_pct": 0.0,
         "avg_buy": null,
         "pnl_pct": null,
         "is_stablecoin": true
@@ -289,74 +289,74 @@
     ],
     "prices": {
       "BABYUSD": {
-        "bid": 0.004731,
-        "ask": 0.004735,
-        "last": 0.004735,
-        "high_24h": 0.004831,
-        "low_24h": 0.004719,
-        "volume_24h": 2638123.3552,
-        "vwap_24h": 0.004780441,
-        "trades_24h": 918
+        "bid": 0.004579,
+        "ask": 0.004585,
+        "last": 0.004583,
+        "high_24h": 0.004778,
+        "low_24h": 0.004433,
+        "volume_24h": 3554675.3961,
+        "vwap_24h": 0.004642167,
+        "trades_24h": 908
       },
       "EIGENUSD": {
-        "bid": 0.0792,
-        "ask": 0.0794,
-        "last": 0.0793,
-        "high_24h": 0.082,
-        "low_24h": 0.0759,
-        "volume_24h": 1505037.42872,
-        "vwap_24h": 0.0790794,
-        "trades_24h": 957
+        "bid": 0.082,
+        "ask": 0.0822,
+        "last": 0.0822,
+        "high_24h": 0.0939,
+        "low_24h": 0.0793,
+        "volume_24h": 5608934.81338,
+        "vwap_24h": 0.0861983,
+        "trades_24h": 3891
       },
       "OPNUSD": {
-        "bid": 0.024,
-        "ask": 0.0241,
-        "last": 0.0243,
-        "high_24h": 0.025,
-        "low_24h": 0.0241,
-        "volume_24h": 113225.40817,
-        "vwap_24h": 0.02460002,
-        "trades_24h": 63
+        "bid": 0.0227,
+        "ask": 0.0228,
+        "last": 0.0227,
+        "high_24h": 0.0242,
+        "low_24h": 0.0226,
+        "volume_24h": 105815.83086,
+        "vwap_24h": 0.02384428,
+        "trades_24h": 89
       },
       "PENGUUSD": {
-        "bid": 0.003376,
-        "ask": 0.003379,
-        "last": 0.003377,
-        "high_24h": 0.003471,
-        "low_24h": 0.003289,
-        "volume_24h": 148939049.50235,
-        "vwap_24h": 0.003401052,
-        "trades_24h": 1876
+        "bid": 0.003332,
+        "ask": 0.003334,
+        "last": 0.003333,
+        "high_24h": 0.003436,
+        "low_24h": 0.003293,
+        "volume_24h": 65912487.64172,
+        "vwap_24h": 0.003373707,
+        "trades_24h": 1511
       },
       "SOLUSD": {
-        "bid": 59.47,
-        "ask": 59.48,
-        "last": 59.49,
-        "high_24h": 60.66,
-        "low_24h": 56.74,
-        "volume_24h": 468662.00781448,
-        "vwap_24h": 59.43205,
-        "trades_24h": 37221
+        "bid": 60.25,
+        "ask": 60.26,
+        "last": 60.26,
+        "high_24h": 61.52,
+        "low_24h": 58.85,
+        "volume_24h": 245644.36226726,
+        "vwap_24h": 59.93727,
+        "trades_24h": 27561
       },
       "XETHZUSD": {
-        "bid": 1542.18,
-        "ask": 1543.15,
-        "last": 1542.78,
-        "high_24h": 1588.5,
-        "low_24h": 1484.63,
-        "volume_24h": 46831.00485371,
-        "vwap_24h": 1537.22062,
-        "trades_24h": 49026
+        "bid": 1548.52,
+        "ask": 1548.53,
+        "last": 1548.52,
+        "high_24h": 1582.49,
+        "low_24h": 1481.01,
+        "volume_24h": 41593.82322763,
+        "vwap_24h": 1545.50181,
+        "trades_24h": 36002
       },
       "XXBTZUSD": {
-        "bid": 46784.0,
-        "ask": 46794.7,
-        "last": 46784.0,
-        "high_24h": 47445.4,
-        "low_24h": 45251.4,
-        "volume_24h": 4224.7556704,
-        "vwap_24h": 46507.70939,
-        "trades_24h": 148935
+        "bid": 46755.3,
+        "ask": 46755.4,
+        "last": 46755.4,
+        "high_24h": 47445.0,
+        "low_24h": 45900.0,
+        "volume_24h": 2909.55965788,
+        "vwap_24h": 46679.86682,
+        "trades_24h": 119434
       }
     }
   }
